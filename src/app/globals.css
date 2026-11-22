@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #ffffff;
+  --fg: #18181b;
+  --muted: #6b6b76;
+  --line: #e7e7ec;
+  --soft: #f5f5f8;
+  --accent: #4f46e5;
+}
+.dark {
+  --bg: #0e0e12;
+  --fg: #f2f2f5;
+  --muted: #9a9aa8;
+  --line: #26262e;
+  --soft: #17171d;
+  --accent: #8e88ff;
+}
+.nudge { display: inline-block; animation: nudge 1.2s ease-in-out infinite; }
+@keyframes nudge {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(4px); }
+}
+@theme inline {
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-soft: var(--soft);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 70px; color-scheme: light; }
+html.dark { color-scheme: dark; }
+body { background: var(--bg); color: var(--fg); font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif; line-height: 1.7; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+.wave { display: inline-block; transform-origin: 70% 70%; animation: wave 2.4s 1s ease-in-out 2; }
+@keyframes wave {
+  10%, 30%, 50% { transform: rotate(16deg); }
+  20%, 40% { transform: rotate(-10deg); }
+  60%, 100% { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  html { scroll-behavior: auto; }
+}
