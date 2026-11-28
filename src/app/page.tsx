@@ -3,6 +3,7 @@ import Avatar from "@/components/Avatar";
 import ExperienceTabs from "@/components/ExperienceTabs";
 import ProjectCard from "@/components/ProjectCard";
 import { profile, work, education, achievements, projects } from "@/data/portfolio";
+import SentenceContact from "@/components/SentenceContact";
 const pill =
   "inline-flex items-center gap-2 rounded-full border border-line bg-soft px-4 py-1.5 text-sm transition hover:border-accent hover:text-accent";
 
@@ -133,21 +134,8 @@ export default function Home() {
         <h2 id="contact" className="mb-5 mt-14 text-2xl font-semibold tracking-tight">
           say hi
         </h2>
-        <div className="rounded-2xl border border-line bg-soft p-7">
-          <p className="mb-4 text-muted">{profile.contactText}</p>
-          <div className="flex flex-wrap gap-2">
-            <a
-              href={`mailto:${profile.email}`}
-              className="inline-flex items-center gap-2 rounded-full border border-fg bg-fg px-4 py-1.5 text-sm text-bg transition hover:opacity-85"
-            >
-              <EmailIcon />
-              {profile.email}
-            </a>
-            <a href={`tel:${profile.phoneHref}`} className={pill}>
-              {profile.phone}
-            </a>
-          </div>
-        </div>
+        <SentenceContact />
+
 
         <footer className="mt-16 flex flex-wrap justify-between gap-3 border-t border-line pb-[max(2rem,env(safe-area-inset-bottom))] pt-6 text-sm text-muted">
           <span>© 2026 {profile.name}</span>
