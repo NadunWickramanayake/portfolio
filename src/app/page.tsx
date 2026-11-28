@@ -124,9 +124,11 @@ export default function Home() {
             view more
           </a>
         </div>
-        {projects.map((p) => (
-          <ProjectCard key={p.title} p={p} />
-        ))}
+        <div className="grid gap-5 sm:grid-cols-2">
+          {projects.map((p) => (
+            <ProjectCard key={p.title} p={p} />
+          ))}
+        </div>
 
         <h2 id="contact" className="mb-5 mt-14 text-2xl font-semibold tracking-tight">
           say hi
