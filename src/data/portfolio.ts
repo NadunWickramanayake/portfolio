@@ -4,8 +4,6 @@ export const profile = {
   initials: "NW",
   photos: ["/Me.PNG", "/Me2.PNG"] as string[],
   email: "nadun.wic@gmail.com",
-  phone: "076 397 9945",
-  phoneHref: "+94763979945",
   github: "https://github.com/NadunWickramanayake",
   linkedin: "https://www.linkedin.com/in/nadun-wickramanayake",
   resume: "",
