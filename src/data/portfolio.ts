@@ -73,7 +73,7 @@ export const education: Entry[] = [
   {
     badge: "I",
     org: "Informatics Institute of Technology",
-    logo: "/IIT.jfif",
+    logo: "/IIT.png",
     roles: [
       {
         title: "Foundation Certificate in Higher Education",
@@ -90,7 +90,7 @@ export const achievements: Entry[] = [
   {
     badge: "C",
     org: "Cutting Edge 2023",
-    logo: "/IIT.jfif",
+    logo: "/IIT.png",
     roles: [
       {
         title: "Team lead, MindGuard",
@@ -128,7 +128,7 @@ export const projects: Project[] = [
   },
   {
     title: "MindGuard",
-    image: "/MindGuard.jfif",
+    image: "/MindGuard.png",
     description:
       "A depression screening web app with PHQ-9 and an AI chatbot that makes early mental health support easier to reach. I led the team.",
     tags: ["Python", "Flask", "Firebase", "Logistic Regression"],
