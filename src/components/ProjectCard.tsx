@@ -10,6 +10,13 @@ function Icon({ label }: { label: string }) {
       </svg>
     );
   }
+  if (l.includes("video") || l.includes("demo")) {
+    return (
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M8 5v14l11-7z" />
+      </svg>
+    );
+  }
   return (
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
       <circle cx="12" cy="12" r="10" />
@@ -23,14 +30,14 @@ export default function ProjectCard({ p }: { p: Project }) {
 
   return (
     <article className="flex h-full flex-col rounded-2xl border border-line p-4 sm:p-5">
-      <div className="relative aspect-video w-full overflow-hidden rounded-lg border border-line">
+      <div className="relative aspect-[11/5] w-full overflow-hidden rounded-lg border border-line bg-soft">
         {p.image ? (
           <Image
             src={p.image}
             alt={`${p.title} screenshot`}
             fill
             sizes="(min-width: 640px) 340px, 100vw"
-            className="object-cover"
+            className="object-contain"
           />
         ) : (
           <div

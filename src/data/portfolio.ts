@@ -1,12 +1,12 @@
 export const profile = {
-  seoDescription:" Software engineer from Sri Lanka. Full-stack and AI projects with Python, React and Node.js. Open to Associate Software Engineer roles.",
+  seoDescription: " Software engineer from Sri Lanka. Full-stack and AI projects with Python, React and Node.js. Open to Associate Software Engineer roles.",
   name: "Nadun Wickramanayake",
   initials: "NW",
-  photos: ["/Me.PNG", "/Me2.PNG"] as string[],
+  photos: ["/me.png", "/me2.png"] as string[],
   email: "nadun.wic@gmail.com",
   github: "https://github.com/NadunWickramanayake",
   linkedin: "https://www.linkedin.com/in/nadun-wickramanayake",
-  resume: "",
+  resume: "resume.pdf",
   status: "Open to Associate Software Engineer roles",
   greeting: "Hi, Nadun here.",
   subtitle: "23yo software engineer from Sri Lanka \u{1F1F1}\u{1F1F0}  ",
@@ -24,17 +24,17 @@ export type Role = {
 };
 
 export type Entry = {
-  badge: string; 
+  badge: string;
   org: string;
-  logo?: string; 
-  roles: Role[]; 
+  logo?: string;
+  roles: Role[];
 };
 
 export const work: Entry[] = [
   {
     badge: "A",
     org: "ATG Ceylon (Pvt) Ltd",
-    logo: "/ATG.PNG", 
+    logo: "/Atg.png",
     roles: [
       {
         title: "IT Systems & Operations Intern",
@@ -48,7 +48,7 @@ export const work: Entry[] = [
         link: { label: "View Certificate", href: "https://drive.google.com/file/d/1EUrPWpDQWe5PJurc0-UflEs5MyzZOuHf/view?usp=drive_link" },
       },
     ],
-    
+
   },
 ];
 
@@ -56,7 +56,7 @@ export const education: Entry[] = [
   {
     badge: "W",
     org: "University of Westminster",
-    logo: "/University_of_Westminster.webp", 
+    logo: "/University_of_Westminster.webp",
     roles: [
       {
         title: "BEng (Hons) Software Engineering, Upper Second Class",
@@ -73,7 +73,7 @@ export const education: Entry[] = [
   {
     badge: "I",
     org: "Informatics Institute of Technology",
-    logo: "/IIT.jfif", 
+    logo: "/IIT.jfif",
     roles: [
       {
         title: "Foundation Certificate in Higher Education",
@@ -109,13 +109,13 @@ export type Project = {
   description: string;
   tags: string[];
   gradient: string;
-  image?: string; 
+  image?: string;
   links: { label: string; href: string }[];
 };
 
 export const projects: Project[] = [
   {
-    image: "/MindBeats.png",
+    image: "/Mindbeats.png",
     title: "MindBeats",
     description:
       "An AI chatbot that detects how you feel with 96.09% accuracy and builds a matching Spotify playlist through the Gemini API.",
@@ -123,16 +123,18 @@ export const projects: Project[] = [
     gradient: "linear-gradient(135deg,#4F46E5,#8E5CF7)",
     links: [
       { label: "Website", href: "https://mindbeats.vercel.app/" },
-      { label: "Source", href: "https://github.com/NadunWickramanayake/MindBeats-AI-Mood-Assistant-FYP" }], 
-      
+      { label: "Source", href: "https://github.com/NadunWickramanayake/MindBeats-AI-Mood-Assistant-FYP" }],
+
   },
   {
     title: "MindGuard",
+    image: "/MindGuard.jfif",
     description:
       "A depression screening web app with PHQ-9 and an AI chatbot that makes early mental health support easier to reach. I led the team.",
     tags: ["Python", "Flask", "Firebase", "Logistic Regression"],
     gradient: "linear-gradient(135deg,#0E9F8E,#2563EB)",
-    links: [{ label: "Source", href: "https://github.com/NadunWickramanayake" }],
+    links: [
+      { label: "Demo video", href: "https://drive.google.com/file/d/1afc-eqlu4i52AdmrSFLzjB0txcxEcGyl/view" },],
   },
   {
     image: "/Hometeq.png",
@@ -143,7 +145,7 @@ export const projects: Project[] = [
     gradient: "linear-gradient(135deg,#E8453C,#F59E0B)",
     links: [
       { label: "Website", href: "https://hometeq.42web.io/index.php" },
-      { label: "Source", href: "https://github.com/NadunWickramanayake/SmartHome-Retail-Core-hometeq" }], 
-      
+      { label: "Source", href: "https://github.com/NadunWickramanayake/SmartHome-Retail-Core-hometeq" }],
+
   },
 ];
